@@ -1,0 +1,78 @@
+.video-capture {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.video-container {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%; /* 16:9 aspect ratio */
+  background: #000;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.video-element {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scaleX(-1); /* Mirror for better UX */
+}
+
+.video-placeholder {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #fff;
+}
+
+.start-camera-button,
+.stop-camera-button {
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.start-camera-button {
+  background: #4CAF50;
+  color: white;
+}
+
+.start-camera-button:hover {
+  background: #45a049;
+}
+
+.stop-camera-button {
+  background: #f44336;
+  color: white;
+  margin-top: 12px;
+}
+
+.stop-camera-button:hover {
+  background: #da190b;
+}
+
+.video-controls {
+  margin-top: 12px;
+  text-align: center;
+}
+
+.error-message {
+  margin-top: 12px;
+  padding: 12px;
+  background: #ffebee;
+  color: #c62828;
+  border-radius: 6px;
+  border-left: 4px solid #c62828;
+}
+
